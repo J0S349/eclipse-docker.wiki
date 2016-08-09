@@ -12,7 +12,7 @@ The goal of this project was to create a virtual environment that is able to red
 
 ## Getting Started in Linux
 
-  ### Installing Docker
+### Installing Docker
   1. Click on this link: [Docker Website](https://docs.docker.com/engine/installation/linux/)
   2. Follow the instructions to install Docker on your Linux machine
   3. Once installation is complete, restart your laptop
